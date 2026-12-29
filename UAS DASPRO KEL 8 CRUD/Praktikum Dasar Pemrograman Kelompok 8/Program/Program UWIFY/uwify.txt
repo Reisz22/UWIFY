@@ -1,0 +1,7 @@
+ID | Nama Barang           | Lokasi             | Status
+-------------------------------------------------------------
+3  | airpod                | kantin              | DITEMUKAN
+4  | botol                  | selasar FIK          | DITEMUKAN
+2  | earphone siver           | perpustakaan lantai 4     | HILANG   
+#ID_TERAKHIR 4
+#ID_KOSONG 1
